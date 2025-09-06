@@ -1,0 +1,11 @@
+{
+  "/dashboard/page": "app/dashboard/page.js",
+  "/page": "app/page.js",
+  "/retail/page": "app/retail/page.js",
+  "/wholesale/page": "app/wholesale/page.js",
+  "/auction/page": "app/auction/page.js",
+  "/customize-request/page": "app/customize-request/page.js",
+  "/mystore/orders/page": "app/mystore/orders/page.js",
+  "/mystore/products/page": "app/mystore/products/page.js",
+  "/mystore/customers/page": "app/mystore/customers/page.js"
+}
